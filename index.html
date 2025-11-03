@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polls App</title>
+    <link rel="stylesheet" href="assets/style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="sidebar-mobile">
+                <img class="logo" src="assets/images/drcom_logo.png" alt="logo-drcom">
+            </div>
+            <div class="poll-card">
+                <form id="poll-form-1" class="poll-form" action="#" style="display: none;" method="POST">
+                    <h2>What’s the next big thing in healthcare marketing?</h2>
+                    <label class="option">
+                        <input type="radio" name="answer" value="1">
+                        <span class="option-label">1.</span>
+                        <span class="option-text">Omnichannel</span>
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="answer" value="2">
+                        <span class="option-label">2.</span>
+                        <span class="option-text">Agentic AI</span>
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="answer" value="3">
+                        <span class="option-label">3.</span>
+                        <span class="option-text">Hyper-personalized HCP journeys</span>
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="answer" value="4">
+                        <span class="option-label">4.</span>
+                        <span class="option-text">Real-time engagement analytics</span>
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="answer" value="5">
+                        <span class="option-label">5.</span>
+                        <input type="text" placeholder="Type your answer" class="option-input">
+                    </label>
+
+                    <div class="form-footer">
+                        <input id="name" type="text" placeholder="Your name*" required>
+                        <input id="email" type="email" placeholder="Your email*" required>
+                        <button type="submit">Vote</button>
+                    </div>
+                </form>
+
+                <div id="poll-form-2" style="display: none;">
+                    <div class="poll-form-2-header">
+                        <img src="assets/images/img_voting.png" alt="Header Image">
+                        <h2>Thanks for voting!</h2>
+                    </div>
+                    <div class="poll-form-2-body">
+                        <p>Your response has been recorded.</p>
+                        <button class="btn btn-primary">New vote</button>
+                        <button class="btn btn-outline">View results</button>
+                        <a style="text-decoration: none;" href="mailto:jude.yeo@drcomgroup.com">
+                            <button class="btn btn-primary">Contact us</button>
+                        </a>
+                    </div>
+                </div>
+                <form id="poll-form-3" class="poll-form" action="#" style="display: block;">
+                    <h2>What’s the next big thing in healthcare marketing?</h2>
+                    <label class="option">
+                        <span class="option-label">1.</span>
+                        <span class="option-text">Omnichannel</span>
+                        <span class="percent">40%</span>
+                    </label>
+
+                    <label class="option">
+                        <span class="option-label">2.</span>
+                        <span class="option-text">Agentic AI</span>
+                        <span class="percent">93%</span>
+                    </label>
+
+                    <label class="option">
+                        <span class="option-label">3.</span>
+                        <span class="option-text">Hyper-personalized HCP journeys</span>
+                        <span class="percent">1%</span>
+                    </label>
+
+                    <label class="option">
+                        <span class="option-label">4.</span>
+                        <span class="option-text">Real-time engagement analytics</span>
+                        <span class="percent">12%</span>
+                    </label>
+
+                    <label class="option">
+                        <span class="option-label">5.</span>
+                        <span class="option-text">Other anser</span>
+                        <span class="percent">2%</span>
+                    </label>
+
+                    <div class="form-footer">
+                        <button id="new-vote" type="submit">New vote</button>
+                        <button class="btn btn-primary">
+                            <a style="text-decoration: none; color: #fff;" href="mailto:jude.yeo@drcomgroup.com">Contact
+                                us</a>
+
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Sidebar with QR -->
+            <div class="sidebar">
+                <img class="logo" src="assets/images/drcom_logo.png" alt="logo-drcom">
+                <div class="qr">
+                    <p>Scan to vote</p>
+                    <img src="assets/images/qr-code.png" alt="QR code">
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <p>© 2025 drcom Medical Creative Digital Agency. <br>All rights reserved.</p>
+        </div>
+    </div>
+    <script src="assets/handle.js"></script>
+</body>
+
+</html>
